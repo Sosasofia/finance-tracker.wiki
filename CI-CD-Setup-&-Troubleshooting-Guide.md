@@ -1,5 +1,3 @@
-# CI/CD Setup & Troubleshooting Guide
-
 This document outlines the CI/CD setup for this repository and the key troubleshooting steps taken to resolve build failures.
 
 ## 1. .NET / C# Backend (`dotnet-ci.yml`)
